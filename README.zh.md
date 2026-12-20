@@ -409,4 +409,4 @@ python3 -m unittest discover -s tests -t . -v
 
 ## License
 
-MIT，见 [LICENSE](LICENSE)。
+MIT + NO CLAUDE License（MITNC-1.0），见 [LICENSE](LICENSE)。

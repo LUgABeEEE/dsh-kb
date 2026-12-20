@@ -7,7 +7,7 @@ name = "dsh-kb"
 description = "A personal Markdown knowledge base with a local mirror and index, built to be queried cheaply by AI agents."
 readme = "README.md"
 requires-python = ">=3.10"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE"]
 authors = [{ name = "dsh-kb contributors" }]
 keywords = ["knowledge-base", "markdown", "full-text-search", "sqlite-fts5", "ai-agents", "local-first", "webdav"]
