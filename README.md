@@ -7,6 +7,7 @@ offline.**
 [![CI](https://github.com/LUgABeEEE/dsh-kb/actions/workflows/ci.yml/badge.svg)](https://github.com/LUgABeEEE/dsh-kb/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/dsh-kb.svg)](https://pypi.org/project/dsh-kb/)
 [![Python](https://img.shields.io/pypi/pyversions/dsh-kb.svg)](https://pypi.org/project/dsh-kb/)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 English | [中文](README.zh.md)
 
